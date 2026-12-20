@@ -1,3 +1,4 @@
+<!-- 2026-12-20 • Fixed the five-field Friday example for a user crontab. -->
 # OS queries
 ## show Linux version
 cat /etc/*release
@@ -101,9 +102,9 @@ $ORACLE_HOME/OPatch/opatch lsinventory
 
 
 ## Syntax for a typical cronjob
-### clean up file every Friday
+### clean up file every Friday at 11:00 local time
 ### **************************************************************************
-11 * * 5 /u01/FridayJob.sh > /u01/logs/FridayJobs.log 2>&1
+0 11 * * 5 /u01/FridayJob.sh > /u01/logs/FridayJobs.log 2>&1
 
 
 
